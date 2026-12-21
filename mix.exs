@@ -2,7 +2,7 @@ defmodule HttpStage.MixProject do
   use Mix.Project
 
   @name "http_stage"
-  @version "0.2.2"
+  @version "0.2.3"
   @source_url "https://github.com/mbta/http_stage"
 
   def project do
